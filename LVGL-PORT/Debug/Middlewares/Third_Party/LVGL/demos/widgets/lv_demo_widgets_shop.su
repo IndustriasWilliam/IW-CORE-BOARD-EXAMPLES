@@ -1,3 +1,0 @@
-../Middlewares/Third_Party/LVGL/demos/widgets/lv_demo_widgets_shop.c:246:13:shop_chart_event_cb	0	static
-../Middlewares/Third_Party/LVGL/demos/widgets/lv_demo_widgets_shop.c:214:19:create_shop_item.constprop.isra	48	static
-../Middlewares/Third_Party/LVGL/demos/widgets/lv_demo_widgets_shop.c:47:6:lv_demo_widgets_shop_create	88	static

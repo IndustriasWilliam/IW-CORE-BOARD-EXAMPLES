@@ -1,6 +1,0 @@
-../Middlewares/Third_Party/LVGL/src/core/lv_obj_class.c:198:13:lv_obj_construct	32	static
-../Middlewares/Third_Party/LVGL/src/core/lv_obj_class.c:47:12:lv_obj_class_create_obj	16	static
-../Middlewares/Third_Party/LVGL/src/core/lv_obj_class.c:105:6:lv_obj_class_init_obj	24	static
-../Middlewares/Third_Party/LVGL/src/core/lv_obj_class.c:137:6:lv_obj_destruct	8	static
-../Middlewares/Third_Party/LVGL/src/core/lv_obj_class.c:157:6:lv_obj_is_editable	0	static
-../Middlewares/Third_Party/LVGL/src/core/lv_obj_class.c:169:6:lv_obj_is_group_def	0	static

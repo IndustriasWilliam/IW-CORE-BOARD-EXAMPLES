@@ -1,6 +1,0 @@
-../Core/Src/lv_port.c:95:13:lv_port_display_flush	7
-../Core/Src/lv_port.c:28:7:lv_port_lvgl_mem_pool_alloc	1
-../Core/Src/lv_port.c:37:6:lv_port_assert_handler	1
-../Core/Src/lv_port.c:45:6:LVGL_Port_Init	8
-../Core/Src/lv_port.c:78:6:LVGL_Port_TaskHandler	2
-../Core/Src/lv_port.c:132:6:HAL_LTDC_ReloadEventCallback	4

@@ -1,5 +1,0 @@
-../Middlewares/Third_Party/LVGL/demos/widgets/lv_demo_widgets_profile.c:442:13:slider_event_cb	14
-../Middlewares/Third_Party/LVGL/demos/widgets/lv_demo_widgets_profile.c:398:13:birthday_event_cb	6
-../Middlewares/Third_Party/LVGL/demos/widgets/lv_demo_widgets_profile.c:423:13:calendar_event_cb	2
-../Middlewares/Third_Party/LVGL/demos/widgets/lv_demo_widgets_profile.c:368:13:ta_event_cb	5
-../Middlewares/Third_Party/LVGL/demos/widgets/lv_demo_widgets_profile.c:48:6:lv_demo_widgets_profile_create	4

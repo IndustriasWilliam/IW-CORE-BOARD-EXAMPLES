@@ -1,6 +1,0 @@
-../Core/Src/lv_port.c:95:13:lv_port_display_flush	16	static,ignoring_inline_asm
-../Core/Src/lv_port.c:28:7:lv_port_lvgl_mem_pool_alloc	0	static
-../Core/Src/lv_port.c:37:6:lv_port_assert_handler	8	static,ignoring_inline_asm
-../Core/Src/lv_port.c:45:6:LVGL_Port_Init	24	static,ignoring_inline_asm
-../Core/Src/lv_port.c:78:6:LVGL_Port_TaskHandler	8	static
-../Core/Src/lv_port.c:132:6:HAL_LTDC_ReloadEventCallback	0	static
