@@ -1,0 +1,10 @@
+Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/gl.o: \
+ ../Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/gl.c \
+ ../Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/../../lv_opengles_private.h \
+ ../Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/../../../../lv_conf_internal.h \
+ ../Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/../../../../lv_conf_kconfig.h \
+ ../Core/Inc/lv_conf.h
+../Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/../../lv_opengles_private.h:
+../Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/../../../../lv_conf_internal.h:
+../Middlewares/Third_Party/LVGL/src/drivers/opengles/glad/src/../../../../lv_conf_kconfig.h:
+../Core/Inc/lv_conf.h:

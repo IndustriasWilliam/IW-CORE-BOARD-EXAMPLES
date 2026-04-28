@@ -1,0 +1,13 @@
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:185:6:lv_style_init	1
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:199:6:lv_style_reset	2
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:257:17:lv_style_register_prop	5
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:288:17:lv_style_get_num_custom_props	1
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:293:6:lv_style_remove_prop	8
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:346:6:lv_style_set_prop	9
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:223:6:lv_style_merge	8
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:211:6:lv_style_copy	2
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:401:16:lv_style_get_prop	8
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:406:6:lv_style_transition_dsc_init	2
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:417:18:lv_style_prop_get_default	15
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:500:6:lv_style_is_empty	1
+../Middlewares/Third_Party/LVGL/src/misc/lv_style.c:507:9:lv_style_prop_lookup_flags	6
